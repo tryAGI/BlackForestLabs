@@ -63,7 +63,7 @@ internal static partial class ModelsFillV1FluxPro10FillPostCommandApiCommand
     private static Option<int?> SafetyTolerance { get; } = new(
         name: @"--safety-tolerance")
     {
-        Description = @"Tolerance level for input and output moderation. Between 0 and 6, 0 being most strict, 6 being least strict.",
+        Description = @"Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 6.",
     };
 
     private static Option<string?> WebhookUrl { get; } = new(

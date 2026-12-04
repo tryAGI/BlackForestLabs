@@ -484,7 +484,7 @@ namespace BlackForestLabs
         /// Edit instruction, stripped of surrounding whitespace.
         /// </param>
         /// <param name="safetyTolerance">
-        /// Harm moderation tolerance from 0 to 7, with 0 the strictest. The route and organization determine the approved maximum and per-category ceilings. Unapproved levels return 422 with approved levels.<br/>
+        /// Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 4.<br/>
         /// Default Value: 2
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>

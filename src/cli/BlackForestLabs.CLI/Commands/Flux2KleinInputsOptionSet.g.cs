@@ -63,7 +63,7 @@ internal sealed record Flux2KleinInputsOptionSet(
                 },
                 SafetyTolerance: new Option<int?>($"--{normalizedPrefix}safety-tolerance")
                 {
-                    Description = @"Harm moderation tolerance from 0 to 7, with 0 the strictest. The route and organization determine the approved maximum and per-category ceilings. Unapproved levels return 422 with approved levels.",
+                    Description = @"Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 5.",
                 },
                 WebhookUrl: new Option<string?>($"--{normalizedPrefix}webhook-url")
                 {

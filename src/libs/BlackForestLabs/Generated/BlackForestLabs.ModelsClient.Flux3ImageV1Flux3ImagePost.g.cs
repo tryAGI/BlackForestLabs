@@ -498,7 +498,7 @@ namespace BlackForestLabs
         /// Exact output height in pixels, [256, 6256]; width x height at most 16822272 pixels, and at most 4194304 with reference images.
         /// </param>
         /// <param name="safetyTolerance">
-        /// Harm moderation tolerance from 0 to 7, with 0 the strictest. The route and organization determine the approved maximum and per-category ceilings. Unapproved levels return 422 with approved levels.<br/>
+        /// Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 4.<br/>
         /// Default Value: 2
         /// </param>
         /// <param name="grounding">

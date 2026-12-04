@@ -41,7 +41,7 @@ internal static partial class ModelsGenerateFluxToolsVideoUpscaleV1V1FluxToolsVi
     private static Option<int?> SafetyTolerance { get; } = new(
         name: @"--safety-tolerance")
     {
-        Description = @"Harm moderation tolerance from 0 to 7, with 0 the strictest. The route and organization determine the approved maximum and per-category ceilings. Unapproved levels return 422 with approved levels.",
+        Description = @"Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 4.",
     };
 
     private static Option<string?> WebhookUrl { get; } = new(

@@ -61,9 +61,8 @@ namespace BlackForestLabs
         /// Example: 42
         /// </param>
         /// <param name="safetyTolerance">
-        /// Tolerance level for input and output moderation. Between 0 and 6, 0 being most strict, 6 being least strict.<br/>
-        /// Default Value: 2<br/>
-        /// Example: 2
+        /// Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 6.<br/>
+        /// Default Value: 2
         /// </param>
         /// <param name="outputFormat">
         /// Output format for the generated image. Can be 'jpeg', 'png', or 'webp'.<br/>
