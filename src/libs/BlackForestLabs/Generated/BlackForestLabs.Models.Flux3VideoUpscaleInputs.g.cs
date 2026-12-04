@@ -42,7 +42,7 @@ namespace BlackForestLabs
         public double? UpscaleFactor { get; set; }
 
         /// <summary>
-        /// Harm moderation tolerance from 0 to 7, with 0 the strictest. The route and organization determine the approved maximum and per-category ceilings. Unapproved levels return 422 with approved levels.<br/>
+        /// Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 4.<br/>
         /// Default Value: 2
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("safety_tolerance")]
@@ -87,7 +87,7 @@ namespace BlackForestLabs
         /// Default Value: 2F
         /// </param>
         /// <param name="safetyTolerance">
-        /// Harm moderation tolerance from 0 to 7, with 0 the strictest. The route and organization determine the approved maximum and per-category ceilings. Unapproved levels return 422 with approved levels.<br/>
+        /// Harm moderation tolerance from 0 to 6, with 0 the strictest. Without an approved organization moderation policy the maximum is 4.<br/>
         /// Default Value: 2
         /// </param>
         /// <param name="webhookUrl">
