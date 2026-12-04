@@ -11,6 +11,26 @@ namespace BlackForestLabs
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
         Converters = new global::System.Type[]
         {
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsAspectRatioJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsAspectRatioNullableJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsResolutionJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsResolutionNullableJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsGroundingJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsGroundingNullableJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsModeJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsModeNullableJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsOutputFormatJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.Flux31ImageInputsOutputFormatNullableJsonConverter),
+
             typeof(global::BlackForestLabs.JsonConverters.Flux3ImageInputsAspectRatioJsonConverter),
 
             typeof(global::BlackForestLabs.JsonConverters.Flux3ImageInputsAspectRatioNullableJsonConverter),
@@ -76,6 +96,8 @@ namespace BlackForestLabs
             typeof(global::BlackForestLabs.JsonConverters.StatusResponseNullableJsonConverter),
 
             typeof(global::BlackForestLabs.JsonConverters.Flux3VideoInputsBodyJsonConverter),
+
+            typeof(global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>),
 
             typeof(global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>),
 
@@ -151,6 +173,8 @@ namespace BlackForestLabs
 
             typeof(global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>),
 
+            typeof(global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>),
+
             typeof(global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<global::BlackForestLabs.SettledCostResultResponse, global::BlackForestLabs.ResultResponse>),
 
             typeof(global::BlackForestLabs.JsonConverters.UnixTimestampJsonConverter),
@@ -178,9 +202,18 @@ namespace BlackForestLabs
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux2Inputs))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux2KleinInputs))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux2KleinTryonInputs))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux3ImageInputs))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31BoundingBox))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31ImageInputs))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.IList<string>>), TypeInfoPropertyName = "AnyOfStringIListString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31ImageInputsAspectRatio), TypeInfoPropertyName = "Flux31ImageInputsAspectRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31ImageInputsResolution), TypeInfoPropertyName = "Flux31ImageInputsResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31ImageInputsGrounding), TypeInfoPropertyName = "Flux31ImageInputsGrounding2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::BlackForestLabs.Flux31BoundingBox>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31ImageInputsMode), TypeInfoPropertyName = "Flux31ImageInputsMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux31ImageInputsOutputFormat), TypeInfoPropertyName = "Flux31ImageInputsOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux3ImageInputs))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3ImageInputsAspectRatio?, string>), TypeInfoPropertyName = "AnyOfFlux3ImageInputsAspectRatioString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux3ImageInputsAspectRatio), TypeInfoPropertyName = "Flux3ImageInputsAspectRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.Flux3ImageInputsResolution), TypeInfoPropertyName = "Flux3ImageInputsResolution2")]
@@ -233,8 +266,10 @@ namespace BlackForestLabs
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>), TypeInfoPropertyName = "AnyOfAsyncResponseAsyncWebhookResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<global::BlackForestLabs.SettledCostResultResponse, global::BlackForestLabs.ResultResponse>), TypeInfoPropertyName = "AnyOfSettledCostResultResponseResultResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.List<string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::BlackForestLabs.Flux31BoundingBox>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>, global::System.Collections.Generic.List<string>, global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>>))]
