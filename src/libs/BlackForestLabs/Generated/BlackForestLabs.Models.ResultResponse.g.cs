@@ -24,7 +24,7 @@ namespace BlackForestLabs
         public required global::BlackForestLabs.StatusResponse Status { get; set; }
 
         /// <summary>
-        ///
+        /// Successful media results containing sample or samples include upsampled_prompt (string or null when unavailable), except Cards. Polling and completion webhooks use the same prompt contract. Each endpoint's existing prompt value or omission is preserved; the two fields may match. Cards v1/v2 retain their JSON string in prompt without upsampled_prompt. Non-media results and pending, failed or moderated responses retain their existing formats.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("result")]
         public object? Result { get; set; }
@@ -60,7 +60,9 @@ namespace BlackForestLabs
         /// Task id for retrieving result
         /// </param>
         /// <param name="status"></param>
-        /// <param name="result"></param>
+        /// <param name="result">
+        /// Successful media results containing sample or samples include upsampled_prompt (string or null when unavailable), except Cards. Polling and completion webhooks use the same prompt contract. Each endpoint's existing prompt value or omission is preserved; the two fields may match. Cards v1/v2 retain their JSON string in prompt without upsampled_prompt. Non-media results and pending, failed or moderated responses retain their existing formats.
+        /// </param>
         /// <param name="progress"></param>
         /// <param name="details"></param>
         /// <param name="preview"></param>
