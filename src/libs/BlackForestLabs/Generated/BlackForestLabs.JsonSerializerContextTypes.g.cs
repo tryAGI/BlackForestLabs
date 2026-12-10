@@ -158,215 +158,247 @@ namespace BlackForestLabs
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageInputs? Type30 { get; set; }
+        public global::BlackForestLabs.Flux31VideoInputs? Type30 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3ImageInputsAspectRatio?, string>? Type31 { get; set; }
+        public global::BlackForestLabs.Flux31VideoInputsMode? Type31 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageInputsAspectRatio? Type32 { get; set; }
+        public global::System.Collections.Generic.IList<global::BlackForestLabs.Flux31VideoReference>? Type32 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageInputsResolution? Type33 { get; set; }
+        public global::BlackForestLabs.Flux31VideoReference? Type33 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageKleinInputs? Type34 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux31VideoInputsAspectRatio?, string>? Type34 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3ImageKleinInputsAspectRatio?, string>? Type35 { get; set; }
+        public global::BlackForestLabs.Flux31VideoInputsAspectRatio? Type35 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageKleinInputsAspectRatio? Type36 { get; set; }
+        public global::BlackForestLabs.AnyOf<int?, string>? Type36 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageKleinInputsResolution? Type37 { get; set; }
+        public global::BlackForestLabs.Flux31VideoInputsResolution? Type37 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3ImageKleinInputsOutputFormat? Type38 { get; set; }
+        public global::BlackForestLabs.Flux31VideoReferenceType? Type38 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoDraftEnhanceInputs? Type39 { get; set; }
+        public global::BlackForestLabs.Flux3ImageInputs? Type39 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoDraftEnhanceInputsResolution? Type40 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3ImageInputsAspectRatio?, string>? Type40 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoI2VInputs? Type41 { get; set; }
+        public global::BlackForestLabs.Flux3ImageInputsAspectRatio? Type41 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoI2VInputsAspectRatio?, string>? Type42 { get; set; }
+        public global::BlackForestLabs.Flux3ImageInputsResolution? Type42 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoI2VInputsAspectRatio? Type43 { get; set; }
+        public global::BlackForestLabs.Flux3ImageKleinInputs? Type43 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<int?, string>? Type44 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3ImageKleinInputsAspectRatio?, string>? Type44 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoI2VInputsResolution? Type45 { get; set; }
+        public global::BlackForestLabs.Flux3ImageKleinInputsAspectRatio? Type45 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>, global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>>>? Type46 { get; set; }
+        public global::BlackForestLabs.Flux3ImageKleinInputsResolution? Type46 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>? Type47 { get; set; }
+        public global::BlackForestLabs.Flux3ImageKleinInputsOutputFormat? Type47 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<double?, string>? Type48 { get; set; }
+        public global::BlackForestLabs.Flux3VideoDraftEnhanceInputs? Type48 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>>? Type49 { get; set; }
+        public global::BlackForestLabs.Flux3VideoDraftEnhanceInputsResolution? Type49 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoInputsBody? Type50 { get; set; }
+        public global::BlackForestLabs.Flux3VideoI2VInputs? Type50 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoT2VInputs? Type51 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoI2VInputsAspectRatio?, string>? Type51 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoV2VInputs? Type52 { get; set; }
+        public global::BlackForestLabs.Flux3VideoI2VInputsAspectRatio? Type52 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoInputsBodyDiscriminator? Type53 { get; set; }
+        public global::BlackForestLabs.Flux3VideoI2VInputsResolution? Type53 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoInputsBodyDiscriminatorMode? Type54 { get; set; }
+        public global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>, global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>>>? Type54 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoT2VInputsAspectRatio?, string>? Type55 { get; set; }
+        public global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>? Type55 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoT2VInputsAspectRatio? Type56 { get; set; }
+        public global::BlackForestLabs.AnyOf<double?, string>? Type56 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoT2VInputsResolution? Type57 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<double?, string>>>? Type57 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoUpscaleInputs? Type58 { get; set; }
+        public global::BlackForestLabs.Flux3VideoInputsBody? Type58 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio?, string>? Type59 { get; set; }
+        public global::BlackForestLabs.Flux3VideoT2VInputs? Type59 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio? Type60 { get; set; }
+        public global::BlackForestLabs.Flux3VideoV2VInputs? Type60 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoV2VInputsResolution? Type61 { get; set; }
+        public global::BlackForestLabs.Flux3VideoInputsBodyDiscriminator? Type61 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoVE2VNamedInputs? Type62 { get; set; }
+        public global::BlackForestLabs.Flux3VideoInputsBodyDiscriminatorMode? Type62 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxDevInputs? Type63 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoT2VInputsAspectRatio?, string>? Type63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxKontextProInputs? Type64 { get; set; }
+        public global::BlackForestLabs.Flux3VideoT2VInputsAspectRatio? Type64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxOutpaintingInputs? Type65 { get; set; }
+        public global::BlackForestLabs.Flux3VideoT2VInputsResolution? Type65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxOutpaintingInputsMode? Type66 { get; set; }
+        public global::BlackForestLabs.Flux3VideoUpscaleInputs? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxPro11Inputs? Type67 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio?, string>? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxProExpandInputs? Type68 { get; set; }
+        public global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxProFillInputs? Type69 { get; set; }
+        public global::BlackForestLabs.Flux3VideoV2VInputsResolution? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxUltraInput? Type70 { get; set; }
+        public global::BlackForestLabs.Flux3VideoVE2VNamedInputs? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.HTTPValidationError? Type71 { get; set; }
+        public global::BlackForestLabs.FluxDevInputs? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::BlackForestLabs.ValidationError>? Type72 { get; set; }
+        public global::BlackForestLabs.FluxKontextProInputs? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.ValidationError? Type73 { get; set; }
+        public global::BlackForestLabs.FluxOutpaintingInputs? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.MyFinetunesResponse? Type74 { get; set; }
+        public global::BlackForestLabs.FluxOutpaintingInputsMode? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<object>? Type75 { get; set; }
+        public global::BlackForestLabs.FluxPro11Inputs? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.ResultResponse? Type76 { get; set; }
+        public global::BlackForestLabs.FluxProExpandInputs? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.StatusResponse? Type77 { get; set; }
+        public global::BlackForestLabs.FluxProFillInputs? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.SettledCostResultResponse? Type78 { get; set; }
+        public global::BlackForestLabs.FluxUltraInput? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<string, int?>>? Type79 { get; set; }
+        public global::BlackForestLabs.HTTPValidationError? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<string, int?>? Type80 { get; set; }
+        public global::System.Collections.Generic.IList<global::BlackForestLabs.ValidationError>? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>? Type81 { get; set; }
+        public global::BlackForestLabs.ValidationError? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.SettledCostResultResponse, global::BlackForestLabs.ResultResponse>? Type82 { get; set; }
+        public global::BlackForestLabs.MyFinetunesResponse? Type82 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<object>? Type83 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::BlackForestLabs.ResultResponse? Type84 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::BlackForestLabs.StatusResponse? Type85 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::BlackForestLabs.SettledCostResultResponse? Type86 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<string, int?>>? Type87 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::BlackForestLabs.AnyOf<string, int?>? Type88 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>? Type89 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.SettledCostResultResponse, global::BlackForestLabs.ResultResponse>? Type90 { get; set; }
 
         /// <summary>
         ///
@@ -387,26 +419,30 @@ namespace BlackForestLabs
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>, global::System.Collections.Generic.List<string>, global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>>>? ListType4 { get; set; }
+        public global::System.Collections.Generic.List<global::BlackForestLabs.Flux31VideoReference>? ListType4 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>? ListType5 { get; set; }
+        public global::BlackForestLabs.AnyOf<string, global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>, global::System.Collections.Generic.List<string>, global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>>>? ListType5 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>>? ListType6 { get; set; }
+        public global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>? ListType6 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::BlackForestLabs.ValidationError>? ListType7 { get; set; }
+        public global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<double?, string>>>? ListType7 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<object>? ListType8 { get; set; }
+        public global::System.Collections.Generic.List<global::BlackForestLabs.ValidationError>? ListType8 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<string, int?>>? ListType9 { get; set; }
+        public global::System.Collections.Generic.List<object>? ListType9 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::BlackForestLabs.AnyOf<string, int?>>? ListType10 { get; set; }
     }
 }

@@ -87,6 +87,7 @@ namespace BlackForestLabs
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::BlackForestLabs.JsonConverters.AnyOfJsonConverter<int?, string>());
