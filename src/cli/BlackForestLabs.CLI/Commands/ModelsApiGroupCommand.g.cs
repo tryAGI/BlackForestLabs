@@ -36,6 +36,7 @@ internal static partial class ModelsApiGroupCommand
                          command.Subcommands.Add(ModelsGenerateFluxToolsOutpaintingV1V1FluxToolsOutpaintingV1PostCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsGenerateFluxToolsVideoEditV1V1FluxToolsVideoEditV1PostCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsGenerateFluxToolsVideoUpscaleV1V1FluxToolsVideoUpscaleV1PostCommandApiCommand.Create());
+                         command.Subcommands.Add(ModelsGenerateFluxToolsVideoUpscaleV2V1FluxToolsVideoUpscaleV2PostCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsGenerateFluxToolsVtoV1V1FluxToolsVtoV1PostCommandApiCommand.Create());
                          command.Subcommands.Add(ModelsGenerateFluxToolsVtoV2V1FluxToolsVtoV2PostCommandApiCommand.Create());
         CustomizeCommand(ref command);
