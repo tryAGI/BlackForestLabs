@@ -306,103 +306,99 @@ namespace BlackForestLabs
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoUpscaleV2Inputs? Type67 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio?, string>? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio?, string>? Type68 { get; set; }
+        public global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoV2VInputsAspectRatio? Type69 { get; set; }
+        public global::BlackForestLabs.Flux3VideoV2VInputsResolution? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoV2VInputsResolution? Type70 { get; set; }
+        public global::BlackForestLabs.Flux3VideoVE2VNamedInputs? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.Flux3VideoVE2VNamedInputs? Type71 { get; set; }
+        public global::BlackForestLabs.FluxDevInputs? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxDevInputs? Type72 { get; set; }
+        public global::BlackForestLabs.FluxKontextProInputs? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxKontextProInputs? Type73 { get; set; }
+        public global::BlackForestLabs.FluxOutpaintingInputs? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxOutpaintingInputs? Type74 { get; set; }
+        public global::BlackForestLabs.FluxOutpaintingInputsMode? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxOutpaintingInputsMode? Type75 { get; set; }
+        public global::BlackForestLabs.FluxPro11Inputs? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxPro11Inputs? Type76 { get; set; }
+        public global::BlackForestLabs.FluxProExpandInputs? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxProExpandInputs? Type77 { get; set; }
+        public global::BlackForestLabs.FluxProFillInputs? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxProFillInputs? Type78 { get; set; }
+        public global::BlackForestLabs.FluxUltraInput? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.FluxUltraInput? Type79 { get; set; }
+        public global::BlackForestLabs.HTTPValidationError? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.HTTPValidationError? Type80 { get; set; }
+        public global::System.Collections.Generic.IList<global::BlackForestLabs.ValidationError>? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::BlackForestLabs.ValidationError>? Type81 { get; set; }
+        public global::BlackForestLabs.ValidationError? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.ValidationError? Type82 { get; set; }
+        public global::BlackForestLabs.MyFinetunesResponse? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.MyFinetunesResponse? Type83 { get; set; }
+        public global::System.Collections.Generic.IList<object>? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<object>? Type84 { get; set; }
+        public global::BlackForestLabs.ResultResponse? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.ResultResponse? Type85 { get; set; }
+        public global::BlackForestLabs.StatusResponse? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.StatusResponse? Type86 { get; set; }
+        public global::BlackForestLabs.SettledCostResultResponse? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.SettledCostResultResponse? Type87 { get; set; }
+        public global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<string, int?>>? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::BlackForestLabs.AnyOf<string, int?>>? Type88 { get; set; }
+        public global::BlackForestLabs.AnyOf<string, int?>? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<string, int?>? Type89 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>? Type90 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.SettledCostResultResponse, global::BlackForestLabs.ResultResponse>? Type91 { get; set; }
+        public global::BlackForestLabs.AnyOf<global::BlackForestLabs.SettledCostResultResponse, global::BlackForestLabs.ResultResponse>? Type90 { get; set; }
 
         /// <summary>
         ///

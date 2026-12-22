@@ -27,11 +27,11 @@ namespace BlackForestLabs
             };
         partial void PrepareGenerateFluxToolsVideoUpscaleV2V1FluxToolsVideoUpscaleV2PostArguments(
             global::System.Net.Http.HttpClient httpClient,
-            global::BlackForestLabs.Flux3VideoUpscaleV2Inputs request);
+            global::BlackForestLabs.Flux3VideoUpscaleInputs request);
         partial void PrepareGenerateFluxToolsVideoUpscaleV2V1FluxToolsVideoUpscaleV2PostRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            global::BlackForestLabs.Flux3VideoUpscaleV2Inputs request);
+            global::BlackForestLabs.Flux3VideoUpscaleInputs request);
         partial void ProcessGenerateFluxToolsVideoUpscaleV2V1FluxToolsVideoUpscaleV2PostResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -51,7 +51,7 @@ namespace BlackForestLabs
         /// <exception cref="global::BlackForestLabs.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>> GenerateFluxToolsVideoUpscaleV2V1FluxToolsVideoUpscaleV2PostAsync(
 
-            global::BlackForestLabs.Flux3VideoUpscaleV2Inputs request,
+            global::BlackForestLabs.Flux3VideoUpscaleInputs request,
             global::BlackForestLabs.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -74,7 +74,7 @@ namespace BlackForestLabs
         /// <exception cref="global::BlackForestLabs.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::BlackForestLabs.AutoSDKHttpResponse<global::BlackForestLabs.AnyOf<global::BlackForestLabs.AsyncResponse, global::BlackForestLabs.AsyncWebhookResponse>>> GenerateFluxToolsVideoUpscaleV2V1FluxToolsVideoUpscaleV2PostAsResponseAsync(
 
-            global::BlackForestLabs.Flux3VideoUpscaleV2Inputs request,
+            global::BlackForestLabs.Flux3VideoUpscaleInputs request,
             global::BlackForestLabs.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -481,7 +481,7 @@ namespace BlackForestLabs
         /// The clip to upscale: base64-encoded mp4 (max 50MB) or an http(s) URL. The output keeps the clip's own frames and frame rate up to 30 fps; a faster clip keeps every second frame (or every nth), so 50 fps comes back at 25 fps and 60 fps at 30 fps. Clips up to 60 seconds are upscaled whole; a clip slightly over 60 seconds is upscaled up to that mark, and one well over is rejected. At most 2560x1440 (3.7 megapixels) per frame: this endpoint upscales toward 4K, so downscale a larger source before submitting it.
         /// </param>
         /// <param name="prompt">
-        /// Optional description of the clip's content, steering the enhanced detail in precise mode. Creative mode always upscales with its own neutral instruction.
+        /// Optional description of the clip's content, steering the enhanced detail. Describe the scene in full sentences: creative mode skips phrases of three words or fewer and anything about sound. Leave empty for a neutral upscale.
         /// </param>
         /// <param name="creativity">
         /// Upscale behavior: 0 preserves the source precisely; 1 allows creative detail enhancement.<br/>
@@ -516,7 +516,7 @@ namespace BlackForestLabs
             global::BlackForestLabs.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
-            var __request = new global::BlackForestLabs.Flux3VideoUpscaleV2Inputs
+            var __request = new global::BlackForestLabs.Flux3VideoUpscaleInputs
             {
                 User = user,
                 InputVideo = inputVideo,
